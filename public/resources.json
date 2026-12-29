@@ -1,0 +1,542 @@
+{
+  "language": "saraiki",
+  "count": 67,
+  "resources": [
+    {
+      "title": "The Contentious Path from Language to Land: The Movement for a Siraiki Province in Pakistan",
+      "url": "https://doi.org/10.1007/978-3-032-13772-2_4",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Siraiki",
+      "date": "2026",
+      "license": null
+    },
+    {
+      "title": "Saraiki language characters dataset (SLCD)",
+      "url": "https://doi.org/10.1016/j.dib.2024.110473",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2024-06",
+      "license": null
+    },
+    {
+      "title": "Siraiki: A Language Movement in Pakistan",
+      "url": "https://doi.org/10.1017/s0026749x00014190",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Siraiki",
+      "date": "1977-07",
+      "license": null
+    },
+    {
+      "title": "C. Shackle: The Siraiki language of central Pakistan: a reference grammar. viii, 198 pp. [London]: School of Oriental and African Studies, University of London, 1976. £8.",
+      "url": "https://doi.org/10.1017/s0041977x00046292",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Siraiki",
+      "date": "1977-10",
+      "license": null
+    },
+    {
+      "title": "Siraiki Language Speakers in London: A Case Study",
+      "url": "https://doi.org/10.1080/00856401.2023.2289743",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Siraiki",
+      "date": "2024-01-08",
+      "license": null
+    },
+    {
+      "title": "Saraiki Language Word Prediction And Spell Correction Framework",
+      "url": "https://doi.org/10.1109/inmic56986.2022.9972938",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2022-10-21",
+      "license": null
+    },
+    {
+      "title": "A Descriptive Grammar of Hindko, Panjabi, and Saraiki",
+      "url": "https://doi.org/10.1515/9781614512257",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2019-08-19",
+      "license": null
+    },
+    {
+      "title": "A Finite-State Morphological Analyzer for Saraiki",
+      "url": "https://doi.org/10.21437/sigul.2023-3",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2023-08-18",
+      "license": null
+    },
+    {
+      "title": "Language Attrition and its Impact on Culture – A Case of Saraiki in Dera Ghazi Khan Region",
+      "url": "https://doi.org/10.31703/glr.2021%28vi-iii%29.06",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-09-30",
+      "license": null
+    },
+    {
+      "title": "Exploring the Factors Contributing to the Attrition of Saraiki Language in Dera Ismail Khan",
+      "url": "https://doi.org/10.31703/grr.2024%28ix-i%29.17",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2024-03-30",
+      "license": null
+    },
+    {
+      "title": "The Effects of Parents' Socialization Using Languages Other Than Their Indigenous Language: A Case Study of the Saraiki Language Shift",
+      "url": "https://doi.org/10.31703/gssr.2025%28x-iii%29.04",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-08-09",
+      "license": null
+    },
+    {
+      "title": "Investigating the Impact of Translanguaging on English Proficiency: A Study of Saraiki English Language Learners",
+      "url": "https://doi.org/10.31703/gssr.2025%28x-iii%29.16",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-09-11",
+      "license": null
+    },
+    {
+      "title": "Saraiki Language Hybrid Stemmer Using Rule-Based and LSTM-Based Sequence-To-Sequence Model Approach",
+      "url": "https://doi.org/10.32350/icr.0202.02",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2022-12-25",
+      "license": null
+    },
+    {
+      "title": "Laryngeal Metathesis in Saraiki Language",
+      "url": "https://doi.org/10.32350/jcct.51.02",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2023-03-31",
+      "license": null
+    },
+    {
+      "title": "Impacts of Arabic Language and Literature on Khawaja Farid's Saraiki Poetic Work",
+      "url": "https://doi.org/10.36476/jirs.7%3A1.06.2022.10",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2022-06-20",
+      "license": null
+    },
+    {
+      "title": "A Novel Parts of Speech (POS) Tagset for morphological, syntactic and lexical annotations of Saraiki language",
+      "url": "https://doi.org/10.36785/2021111459",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-06-08",
+      "license": null
+    },
+    {
+      "title": "A Novel Parts of Speech (POS) Tagset for morphological, syntactic and lexical annotations of Saraiki language",
+      "url": "https://doi.org/10.36785/jaes.111459",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-06-08",
+      "license": null
+    },
+    {
+      "title": "Interplay between Socio-Economic Factors and Language Shift: A Study of Saraiki Language in D.G. Khan",
+      "url": "https://doi.org/10.36902/rjsser-vol1-iss4-2020%28411-417%29",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2020-12-26",
+      "license": null
+    },
+    {
+      "title": "Word Stress system of the Saraiki language",
+      "url": "https://doi.org/10.4312/ala.11.1.129-145",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-01-30",
+      "license": null
+    },
+    {
+      "title": "Voice Onset Time (VOT) Analysis of Saraiki Stops: Phonological and Perceptual Implications",
+      "url": "https://doi.org/10.47205/plhr.2024%288-iii%2942",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2024-09-30",
+      "license": null
+    },
+    {
+      "title": "Identification of Ideational Grammatical Metaphor in Saraiki Language and its Deployment in Different Registers of Saraiki and English: A Contrastive Study",
+      "url": "https://doi.org/10.52015/numljci.v21iii.261",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2023-12-31",
+      "license": null
+    },
+    {
+      "title": "The Development of Nominal Synsets for the Saraiki Language: A Corpus-based Analysis",
+      "url": "https://doi.org/10.52015/numljci.v23ii.291",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-06-28",
+      "license": null
+    },
+    {
+      "title": "From the Historical Archive: Saraiki Language and the Sociopolitical Identity of Saraiki Community",
+      "url": "https://doi.org/10.53555/ks.v12i3.3652",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2024",
+      "license": null
+    },
+    {
+      "title": "11-Analytical Study of the Saraiki Language and Literature in  Pakistan since Through Ages",
+      "url": "https://doi.org/10.53575/irjei.11-v2.2%2821%29109-115",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-09-20",
+      "license": null
+    },
+    {
+      "title": "URDU21-Historical Study of Hamd-Nigari in Saraiki Language Saraiki",
+      "url": "https://doi.org/10.53575/u21.v5.03%2821%29.229-235",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2022-01-22",
+      "license": null
+    },
+    {
+      "title": "URDU-21 Historical Study of Hamd-Nigari in Saraiki Language Saraiki",
+      "url": "https://doi.org/10.53575/u21.v5.03.%2821%29229-235",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-10-24",
+      "license": null
+    },
+    {
+      "title": "Historical Study of Hamd-Nigari in Saraiki Language Saraiki",
+      "url": "https://doi.org/10.53575/u5.v6.01.%2822%2936-42",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2022-03-31",
+      "license": null
+    },
+    {
+      "title": "Saraiki, Punjabi And Urdu: Linguistic And Literary Similarities",
+      "url": "https://doi.org/10.58760/dareechaetahqeeq.v4i4.154",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2023-12-31",
+      "license": null
+    },
+    {
+      "title": "Linguistic choices of Siraiki speakers in the selected life domains",
+      "url": "https://doi.org/10.62019/abgmce.v5i1.178",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Siraiki",
+      "date": "2025-06-30",
+      "license": null
+    },
+    {
+      "title": "Folk Wisdom: The Role of figurative language in the Saraiki identity through animal imagery in poetry of Khawaja Ghulam Fareed",
+      "url": "https://doi.org/10.62019/hateqj95",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-12-27",
+      "license": null
+    },
+    {
+      "title": "Ethnographic Study of the Saraiki Identity and Its  Struggle for Cultural Recognition",
+      "url": "https://doi.org/10.62345/jads.2025.14.2.18",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-05-03",
+      "license": null
+    },
+    {
+      "title": "UNREVEALING LANGUAGE ENDANGERMENT: A SOCIOLINGUISTIC INQUIRY INTO THE DECLINE OF SARAIKI",
+      "url": "https://doi.org/10.63878/jalt1448",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-11-07",
+      "license": null
+    },
+    {
+      "title": "A Perceptive Study of Ethnolinguistic Vitality of Siraiki Language in a Linguistically Competitive Environment",
+      "url": "https://doi.org/10.68379/sy11rx22",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Siraiki",
+      "date": "2026-06-30",
+      "license": null
+    },
+    {
+      "title": "Core and Periphery in Saraiki Verbal Morphology: A Corpus-Based Study",
+      "url": "https://doi.org/10.70670/sra.v3i4.1884",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-12-29",
+      "license": null
+    },
+    {
+      "title": "A Comparative Morphological and Computational Analysis of Saraiki and Urdu Verbs",
+      "url": "https://doi.org/10.70670/sra.v4i1.1885",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-03-29",
+      "license": null
+    },
+    {
+      "title": "Impact of National Language Planning and Policy on Indigenous Languages in Pakistan: A Case Study of Punjabi and Saraiki Landscape",
+      "url": "https://doi.org/10.71281/jals.v3i4.582",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-12-20",
+      "license": null
+    },
+    {
+      "title": "Saraiki_Dataset_0-9",
+      "url": "https://github.com/ahmadtangwani/Saraiki_Dataset_0-9",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-10-18",
+      "license": null
+    },
+    {
+      "title": "Saraiki-Dataset",
+      "url": "https://github.com/aleedepal/Saraiki-Dataset",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-03-07",
+      "license": null
+    },
+    {
+      "title": "Saraiki_Keyboard",
+      "url": "https://github.com/am395-cmd/Saraiki_Keyboard",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-01-08",
+      "license": null
+    },
+    {
+      "title": "Named-Entity-Recognition-for-Saraiki-with-Multilingual-Transformers",
+      "url": "https://github.com/Dr-M-Amin-Nadim/Named-Entity-Recognition-for-Saraiki-with-Multilingual-Transformers",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-10-29",
+      "license": null
+    },
+    {
+      "title": "Saraiki-Keyboard",
+      "url": "https://github.com/jasolangi786/Saraiki-Keyboard",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2017-02-27",
+      "license": null
+    },
+    {
+      "title": "Saraiki-Script",
+      "url": "https://github.com/Jawadkhera/Saraiki-Script",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-11-09",
+      "license": null
+    },
+    {
+      "title": "Saraiki-Poetry-Sentiment-Analysis-NLP",
+      "url": "https://github.com/meemanali/Saraiki-Poetry-Sentiment-Analysis-NLP",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-01-21",
+      "license": null
+    },
+    {
+      "title": "Saraiki-Modern-Literal-Translation",
+      "url": "https://github.com/primebible/Saraiki-Modern-Literal-Translation",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2025-11-12",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": "Saraiki-ASR-Project",
+      "url": "https://github.com/safeetheysay/Saraiki-ASR-Project",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-12-01",
+      "license": null
+    },
+    {
+      "title": "saraiki-speech-assistant",
+      "url": "https://github.com/themohal/saraiki-speech-assistant",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-07-29",
+      "license": null
+    },
+    {
+      "title": "saraiki-translation-app",
+      "url": "https://github.com/themohal/saraiki-translation-app",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2021-03-08",
+      "license": null
+    },
+    {
+      "title": "saraiki-whisper-small-app",
+      "url": "https://github.com/themohal/saraiki-whisper-small-app",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-07-28",
+      "license": null
+    },
+    {
+      "title": "Teaching-AI-to-Speak-Saraiki-A-RoBERTa-Language-Model",
+      "url": "https://github.com/themohal/Teaching-AI-to-Speak-Saraiki-A-RoBERTa-Language-Model",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Saraiki",
+      "date": "2026-07-18",
+      "license": null
+    },
+    {
+      "title": "saraiki-xlmr-pos-tagger",
+      "url": "https://huggingface.co/aphee123/saraiki-xlmr-pos-tagger",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-11-10",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "seraiki-handwritten-numerals",
+      "url": "https://huggingface.co/datasets/tahaListens/seraiki-handwritten-numerals",
+      "type": "dataset",
+      "evidence": "Language and task Seraiki",
+      "date": "2025-07-13",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "seraiki-ocr-dataset",
+      "url": "https://huggingface.co/datasets/tahaListens/seraiki-ocr-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Seraiki",
+      "date": "2025-07-12",
+      "license": null
+    },
+    {
+      "title": "siraiki",
+      "url": "https://huggingface.co/sam422001/siraiki",
+      "type": "model",
+      "evidence": "Language and task Siraiki",
+      "date": "2025-02-28",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "lfm2.5-audio-saraiki",
+      "url": "https://huggingface.co/themohal/lfm2.5-audio-saraiki",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-11-01",
+      "license": null
+    },
+    {
+      "title": "saraiki-english-translation-mt5",
+      "url": "https://huggingface.co/themohal/saraiki-english-translation-mt5",
+      "type": "model",
+      "evidence": "Language and task Saraiki",
+      "date": "2026-09-19",
+      "license": null
+    },
+    {
+      "title": "saraiki-libero-smolvla",
+      "url": "https://huggingface.co/themohal/saraiki-libero-smolvla",
+      "type": "model",
+      "evidence": "Language and task Saraiki",
+      "date": "2026-10-01",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "saraiki-libero-smolvla-bilingual",
+      "url": "https://huggingface.co/themohal/saraiki-libero-smolvla-bilingual",
+      "type": "model",
+      "evidence": "Language and task Saraiki",
+      "date": "2026-10-10",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "saraiki-qwen-8b-tool-use",
+      "url": "https://huggingface.co/themohal/saraiki-qwen-8b-tool-use",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-08-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "saraiki-qwen-image-lora",
+      "url": "https://huggingface.co/themohal/saraiki-qwen-image-lora",
+      "type": "model",
+      "evidence": "Language and task Saraiki",
+      "date": "2026-09-20",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "saraiki-qwen3-vl-8b-vqa",
+      "url": "https://huggingface.co/themohal/saraiki-qwen3-vl-8b-vqa",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-11-09",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "saraiki-roberta-base-small-finetuned3",
+      "url": "https://huggingface.co/themohal/saraiki-roberta-base-small-finetuned3",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2022-05-20",
+      "license": "mit"
+    },
+    {
+      "title": "saraiki-roberta-nlu",
+      "url": "https://huggingface.co/themohal/saraiki-roberta-nlu",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-11-20",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "saraiki-roberta-small-finetuned1",
+      "url": "https://huggingface.co/themohal/saraiki-roberta-small-finetuned1",
+      "type": "model",
+      "evidence": "Language and task Saraiki",
+      "date": "2022-05-07",
+      "license": null
+    },
+    {
+      "title": "saraiki-speecht5",
+      "url": "https://huggingface.co/themohal/saraiki-speecht5",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-12-26",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "saraiki-text-embeddings",
+      "url": "https://huggingface.co/themohal/saraiki-text-embeddings",
+      "type": "model",
+      "evidence": "Language and task Saraiki",
+      "date": "2026-08-12",
+      "license": "mit"
+    },
+    {
+      "title": "saraiki-vits-tts",
+      "url": "https://huggingface.co/themohal/saraiki-vits-tts",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-10-31",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "saraiki-whisper-small",
+      "url": "https://huggingface.co/themohal/saraiki-whisper-small",
+      "type": "model",
+      "evidence": "Publisher language tag skr",
+      "date": "2026-11-01",
+      "license": "cc-by-nc-4.0"
+    }
+  ]
+}
